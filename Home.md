@@ -1,4 +1,6 @@
-This wiki is just empty but needs to be here to get the schema diagram to go somewhere.
+This wiki is just empty but needs to be here to get the schema diagram to go somewhere :)
+
+This is particularly useful as it means it is separate to the main repo so you don't have issues with having to merge the commits back out :)
 
 ## Current schema
 
